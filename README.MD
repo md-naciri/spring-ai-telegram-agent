@@ -1,1 +1,1 @@
-# TP2: Chatbot Spring AI MCP Telegram
+Chatbot Spring AI MCP Telegram
